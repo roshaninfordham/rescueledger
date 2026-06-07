@@ -1,6 +1,8 @@
 streamlit
 pandas
-matplotlib
-seaborn
 python-dotenv
-groq
+openai
+cognee
+plotly
+reportlab
+pytest

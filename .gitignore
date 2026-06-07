@@ -4,9 +4,22 @@
 # Python cache
 __pycache__/
 *.pyc
+.venv/
+.pytest_cache/
 
 # Streamlit
 .streamlit/
+
+# Local Cognee/runtime stores
+.cognee/
+.cognee_system/
+*.sqlite
+*.db
+
+# Verification artifacts
+output/
+.playwright-mcp/
+.playwright-cli/
 
 # OS files
 .DS_Store
